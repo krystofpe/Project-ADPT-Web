@@ -1,0 +1,11 @@
+{
+  "name": "ADPT – art dept timing",
+  "short_name": "ADPT",
+  "lang": "cs",
+  "start_url": "./#/dnes",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8F8F7",
+  "theme_color": "#F8F8F7",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
